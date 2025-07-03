@@ -1,5 +1,6 @@
 
 Why the Logic Evaluation Engine (LEE) Matters
+Latest Update July 3rd 2025
 
 
 *Symbolic Inference. Structural Transparency. Academic Usability.*
@@ -48,15 +49,13 @@ Contact: dianoetic@tuta.com
 CC: kilgoretrout@berkeley.edu  
 License: GNU GPLv3
 
+---
 
-=========================================================================================================================================================
-
-
-# Logic Evaluation Engine: Latest Update July 1st 2025
+Logic Evaluation Engine: Latest Update July 1st 2025
 
 A modular symbolic reasoning system for evaluating logic expressions using Functor-based ASTs and trace-based evaluation. Designed to support modal, counterfactual, and lambda-calculus-style inference in a lightweight, extensible framework.
 
-## 🚀 Key Features
+ 🚀 Key Features
 
 - **Expression Parser**: Parses symbolic JSON-like or list-based structures into composable expression trees.
 - **Evaluator Engine**: Stateful evaluator supporting EX, EEX, SUB, MEM, APP, and LAM logic primitives.
@@ -66,7 +65,7 @@ A modular symbolic reasoning system for evaluating logic expressions using Funct
 - **CLI Interface**: Lightweight terminal-based evaluation with diagram+JSON export.
 - **Extensible Architecture**: Add new logical primitives, visualizations, or inference modes.
 
-## 📂 Folder Structure
+ 📂 Folder Structure
 
 
 logic-evaluation-engine/
@@ -90,7 +89,7 @@ logic-evaluation-engine/
 
 
 
-## ✅ Expression Examples
+ ✅ Expression Examples
 
 json
 
@@ -107,14 +106,14 @@ json
 ["Root", ["SUB", "x", 42], ["Node", {"value": 3}, "MEM", "x"]]
 
 
-## 🔍 Evaluation States
+ 🔍 Evaluation States
 
 - `State.ALIVE`: Expression resolved and bound
 - `State.VAC`: Empty or default state
 - `State.MEM`: Memory resolved
 - `State.JAM`: Failure or paradox state
 
-## 🧠 Research Scope
+ 🧠 Research Scope
 
 This project explores symbolic reasoning and inference by composing small primitives, emulating features from:
 - Modal logic
@@ -124,37 +123,37 @@ This project explores symbolic reasoning and inference by composing small primit
 
 Ideal for AI explainability, formal logic prototyping, or educational logic engines.
 
-## 📦 Installation
+ 📦 Installation
 
 bash
 pip install -r requirements.txt
 python main.py
 
 
-## 🖼️ Web Interface
+ 🖼️ Web Interface
 
 bash
 streamlit run webapp/app.py
 
 
-## 📁 Output
+ 📁 Output
 
 - `/out`: SVG + PNG diagram visualizations
 - `/out/*.json`: Trace manifest logs
 
-## 🧪 Tests
+ 🧪 Tests
 
 bash
 pytest tests/
 
 
-## 🏷️ Version
+ 🏷️ Version
 
 **v0.9.2.2** — Early alpha, fully working logic core with extensible primitives - Stable build: Lambda, App, Substitution Inference complete
 
 
 
-## 🎯 Project Summary
+ 🎯 Project Summary
 
 This is a logic engine built for symbolic reasoning, evaluation tracing, and logic-state transitions over structured expressions. It models inferential phases such as `JAM`, `MEM`, `ALIVE`, and `VAC`, and supports:
 
@@ -168,7 +167,7 @@ The project bridges formal logic, modal grammar, and symbolic execution models i
 
 
 
-## 💻 Folder Structure
+ 💻 Folder Structure
 
 logic_engine/
 
@@ -185,7 +184,7 @@ logic_engine/
 ├── README.md # This document
 
 
-## ✅ Features
+ ✅ Features
 
 - ✅ Phase-aware logic evaluation
 - ✅ Traceable substitutions & failure states
@@ -194,6 +193,7 @@ logic_engine/
 - ✅ Web-based interactive logic evaluation (Streamlit)
 - ✅ Full test suite with `pytest`
 
+---
 
 Logic Evaluation Engine Progress Report
 Last updated: 2025-06-30
