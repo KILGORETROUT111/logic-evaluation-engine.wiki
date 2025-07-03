@@ -1,0 +1,45 @@
+Phase Evaluation in the Logic Evaluation Engine (LEE)
+
+The Logic Evaluation Engine (LEE) introduces a novel and structured model for symbolic evaluation by layering four semantic states — ALIVE, MEM, JAM, and VAC — onto the classical logic evaluation process. These states serve not as mere error markers but as phase indicators that reveal the shape, continuity, or failure of logical reasoning over time.
+
+What Are Evaluation Phases?
+
+LEE's phases correspond to specific modes of symbolic behavior:
+
+ALIVE: Evaluation proceeds logically and symbolically.
+
+JAM: An expression encounters a halt — either contradiction, ill-formedness, or context failure.
+
+MEM: The evaluation defers or suspends while retaining state — memory in symbolic structure.
+
+VAC: No inference occurs — either because structure is missing or indeterminate.
+
+Together, these phases form a rotational logic schema, allowing expressions to move between states in a traceable cycle.
+
+Why This Matters
+
+LEE differs from conventional systems:
+
+Compared to Lisp: LEE's evaluation phases are explicitly surfaced, not buried in runtime or macro flow.
+
+Compared to Monads: LEE does not require typed functional scaffolding; its phase states are visible and structurally mapped.
+
+Compared to Prolog: LEE provides symbolic substitution with readable, pedagogical traces rather than black-box backtracking.
+
+Compared to Coq/Lean: LEE is not a theorem prover. It evaluates expression forms symbolically, not axiomatically.
+
+What This Enables
+
+The JAM/MEM/ALIVE/VAC cycle allows:
+
+Human-readable symbolic trace logs for education or debugging
+
+Evaluation of recursive expressions like the Y-Combinator
+
+Design of modal or temporal extensions that track failure, memory, and suspension
+
+Strategic Use
+
+Phase evaluation is not the marketing core of LEE — it's the semantic engine underneath. It enables the pedagogical and experimental clarity that other tools obscure.
+
+As LEE evolves, phase logic will continue to support its substitution system, lambda handling, memory evaluation, and eventually expression graph modeling and export.
