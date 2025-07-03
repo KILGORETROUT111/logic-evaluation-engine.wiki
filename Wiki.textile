@@ -12,7 +12,7 @@ LEE is not a theorem prover, SAT solver, or logic toy. It is a working core engi
 
 ---
 
-## Who It’s For
+Who It’s For
 
 - *Philosophy of Logic / Philosophy of Language*: Explore intensionality, substitution, self-reference, and trace structure in formal reasoning.
 - *CS and AI Research*: Use as a base for symbolic reasoning overlays, transparency tools for inference, or XAI integration.
@@ -21,7 +21,7 @@ LEE is not a theorem prover, SAT solver, or logic toy. It is a working core engi
 
 ---
 
-## What It Enables
+What It Enables
 
 - **Trace-based Substitution Evaluation**: LEE supports symbolic tracing of lambda application and substitution, with memory-aware inference steps that produce clear, stepwise JSON and visual output.
 - **Visual Exports for Teaching and Debugging**: The engine produces SVG/PNG diagrams and structured JSON manifests for every evaluation.
@@ -31,7 +31,7 @@ LEE is not a theorem prover, SAT solver, or logic toy. It is a working core engi
 
 ---
 
-## What’s Next
+What’s Next
 
 LEE is actively maintained and now seeking:
 
@@ -41,7 +41,7 @@ LEE is actively maintained and now seeking:
 
 ---
 
-## Explore the Project
+Explore the Project
 
 GitHub: [github.com/KILGORETROUT111/logic-evaluation-engine](https://github.com/KILGORETROUT111/logic-evaluation-engine)  
 Contact: dianoetic@tuta.com  
