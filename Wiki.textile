@@ -1,5 +1,5 @@
 
-## Why the Logic Evaluation Engine (LEE) Matters
+Why the Logic Evaluation Engine (LEE) Matters
 
 
 *Symbolic Inference. Structural Transparency. Academic Usability.*
