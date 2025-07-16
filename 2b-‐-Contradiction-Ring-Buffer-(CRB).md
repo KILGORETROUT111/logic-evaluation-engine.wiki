@@ -1,4 +1,4 @@
-# 2c - Contradiction Ring Buffer (CRB)
+# 2b - Contradiction Ring Buffer (CRB)
 
 ## Overview
 
