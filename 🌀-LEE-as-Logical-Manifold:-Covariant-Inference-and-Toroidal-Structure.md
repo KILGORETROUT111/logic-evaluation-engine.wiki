@@ -1,7 +1,3 @@
-
-
-# 🌀 LEE as Logical Manifold: Covariant Inference and Toroidal Structure
-
 ## Abstract
 
 The Logic Evaluation Engine (LEE) operates as a phase-consistent symbolic system that preserves logical structure under contradiction. Its internal structure — defined by the covariant transformation loop `MEM → ALIVE → JAM → MEM` — enables inference to unfold not linearly, but **geometrically**. This paper formalizes LEE's inferential dynamics as a **manifold of logical curvature**, directly paralleling rotational dynamics observed in toroidal brain activity (*Nature*, 2021). The result is not a ...
