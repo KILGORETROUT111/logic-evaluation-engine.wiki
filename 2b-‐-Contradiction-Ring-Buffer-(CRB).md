@@ -99,5 +99,5 @@ class CRBBuffer:
 
 ---
 
-✳️ License: GPL 3.0  
+
 © LEE Project 2025 — [logic-evaluation-engine](https://github.com/KILGORETROUT111/logic-evaluation-engine)
