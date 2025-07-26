@@ -45,10 +45,6 @@ Phase coherence is not measured with booleans — it’s rotational.
 
 Each cell shows the phase similarity of two states (P(a), Q(a), R(a), S(a)) as a cosine-aligned scalar.
 
-![Phase Tensor Matrix CSV](https://github.com/KILGORETROUT111/logic-evaluation-engine/blob/main/evaluation/basis5_unified_phase_dynamics/phase_tensor_matrix.csv).
-
-![Phase Tensor Matrix JSON](https://github.com/KILGORETROUT111/logic-evaluation-engine/blob/main/evaluation/basis5_unified_phase_dynamics/phase_tensor.json).
-
 ![Phase Tensor Matrix](https://github.com/KILGORETROUT111/logic-evaluation-engine/blob/main/evaluation/basis5_unified_phase_dynamics/phase_tensor_matrix.png)
 
 
@@ -61,7 +57,7 @@ Phase evolution is tracked over symbolic rotations:
 - Real: cosine of angular movement
 - Imaginary: sine of epistemic shift
 
-![Phase Decomposition](https://github.com/KILGORETROUT111/logic-evaluation-engine/blob/main/docs/phase_tensor_plot.png)
+![Phase Decomposition](https://github.com/KILGORETROUT111/logic-evaluation-engine/blob/main/evaluation/basis5_unified_phase_dynamics/phase_tensor_plot.png)
 
 ---
 
@@ -73,11 +69,9 @@ Contradictions generate curvature. The `StressIndex` defines where logic is forc
 
   Logical nodes (P, Q, R) show resistance to inference propagation.
 
-![Resistance Graph](https://github.com/KILGORETROUT111/logic-evaluation-engine/blob/main/docs/resistance_graph_derived.png)
+![Resistance Graph](https://github.com/KILGORETROUT111/logic-evaluation-engine/blob/main/evaluation/basis5_unified_phase_dynamics/resistance_graph_derived.png)
 
-![Resistance Graph](https://github.com/KILGORETROUT111/logic-evaluation-engine/blob/main/docs/stress_index_logical_graph.csv)
 
-![Resistance Graph](https://github.com/KILGORETROUT111/logic-evaluation-engine/blob/main/docs/stress_index_logical_graph.json)
 
 ---
 
@@ -90,12 +84,7 @@ Logical recursion is not flat. It rotates.
 P(a) → Q(a) → R(a) → S(a) → P(a)
 Each symbol sits at a phase angle. A complete rotation proves coherence — not because the logic agrees, but because **its contradictions resolve geometrically**.
 
-![Winding History Polar Plot](https://github.com/KILGORETROUT111/logic-evaluation-engine/blob/main/docs/winding_history_phase_space.png)
-
-![Winding History Polar Plot .CSV ](https://github.com/KILGORETROUT111/logic-evaluation-engine/blob/main/docs/winding_history.csv)
-
-![Winding History Polar Plot .JSON ](https://github.com/KILGORETROUT111/logic-evaluation-engine/blob/main/docs/stress_index_logical_graph.json)
-
+![Winding History Polar Plot](https://github.com/KILGORETROUT111/logic-evaluation-engine/blob/main/evaluation/basis5_unified_phase_dynamics/winding_history_phase_space.png)
 
 
 
