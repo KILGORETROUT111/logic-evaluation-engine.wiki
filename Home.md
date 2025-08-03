@@ -2,9 +2,9 @@ Welcome to LEE!
 
 
 
+<img width="825" height="825" alt="image" src="https://github.com/user-attachments/assets/b8b11c6a-3642-4dab-b20e-1160bd3d7ab6" />
 
 
-![Welcome to LEE!](https://github.com/KILGORETROUT111/logic-evaluation-engine/blob/main/docs/lee_nature_2021.png)
 
 
 ## Note
