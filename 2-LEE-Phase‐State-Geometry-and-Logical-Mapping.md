@@ -64,7 +64,7 @@ This dictionary is loaded and validated in `evaluation.py`, used to enforce life
 | ALIVE → MEM     | `⊢ Result ⇒ Commit`                  | ✅ Implemented (state persistence) |
 | MEM → ALIVE     | `⊢ Recall ⇒ Re-execute`              | ✅ Implemented (scope logic) |
 | ALIVE → JAM     | `⊢ Contradiction ⇒ Halt`             | ✅ Triggered on contradictions |
-| JAM → MEM       | `⊢ Resolve ⇒ Archive`                | ✅ Triggered on contradiction-resolution |
+| JAM → MEM       | `⊢ Resolve ⇒ Archive`                | ✅ Triggered on contradiction resolution |
 | ALIVE → VAC     | `⊢ Simplify ⇒ Exit`                  | 🔲 Planned (future state hook) |
 
 ---
@@ -98,6 +98,6 @@ This dictionary is loaded and validated in `evaluation.py`, used to enforce life
 
 ## ✳️ License and Attribution
 
-All symbolic geometry herein is original to the LEE project. Use under GPL 3.0.
+All symbolic geometry herein is original to the LEE project. 
 Contact: [dianoetic@tuta.com](mailto:dianoetic@tuta.com)
 Contact: [kilgoretrout@berkeley.edu](mailto:kilgoretrout@berkeley.edu)
