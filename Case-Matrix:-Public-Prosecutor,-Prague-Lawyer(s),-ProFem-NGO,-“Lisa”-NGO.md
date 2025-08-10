@@ -82,7 +82,14 @@ CEDAW Art. 2"];
     pf_facts -> pf_statutes;
     ln_facts -> ln_statutes;
 }
+
+<img width="1103" height="393" alt="legal_case_actor_map" src="https://github.com/user-attachments/assets/6b1e80bb-42e9-47d4-b7d0-575bdea6ca35" />
+
+
 ```
+
+
+
 
 ---
 *This matrix will be updated as further evidence or statutory references are identified.*
