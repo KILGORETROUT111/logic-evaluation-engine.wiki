@@ -1,4 +1,4 @@
-# Case Matrix: Public Prosecutor, Prague Lawyer(s), ProFem NGO, “Lisa” NGO
+[text](url)# Case Matrix: Public Prosecutor, Prague Lawyer(s), ProFem NGO, “Lisa” NGO
 
 This matrix outlines the logical and legal relationships between key actors in the case, mapped against relevant statutes and obligations.
 
@@ -88,7 +88,7 @@ CEDAW Art. 2"];
 
 ```
 
-
+https://github.com/KILGORETROUT111/logic-evaluation-engine/blob/main/docs/legal_case_actor_map.png
 
 
 ---
