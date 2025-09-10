@@ -20,9 +20,8 @@ Neutral **CaseGraph** demo for evaluating Czech-law obligations vs. observed act
 This is a working, self-contained code sample with CLI and example JSON output.
 
 ---
-## Python module
-```python
-# LEE / CaseGraph – Case: Matula_CSSPraha_2025
+
+# LEE / CaseGraph – Case: Mat_C Praha 2025
 # Purpose: Evaluate Czech-law obligations vs. observed acts using a graph of norms ↔ events.
 # Output: structured verdict with breach-likelihood scores and traceable justifications.
 
@@ -98,12 +97,12 @@ class CaseGraph:
 
 # ---------- Instantiate case ----------
 
-G = CaseGraph(case_id="Matula_CSSPraha_2025")
+G = CaseGraph(case_id="Mat_C Praha_2025")
 
 # Actors
-G.add_actor(Actor("A1", "Mgr. et Mgr. Martin Matula", "person"))
-G.add_actor(Actor("A2", "CSS Praha – Intervenční centrum", "org"))
-G.add_actor(Actor("A3", "Complainant (W.A.P.)", "person"))
+G.add_actor(Actor("A1", "Mgr.  Mat", "person"))
+G.add_actor(Actor("A2", "C Praha – cent", "org"))
+G.add_actor(Actor("A3", "Complainant (Nov.)", "person"))
 
 # Norms (Czech law + Istanbul Convention)
 G.add_norm(Norm(
@@ -304,34 +303,6 @@ if __name__ == "__main__":
         from pprint import pprint
         pprint(out)
 
-```
-
-## Usage
-```bash
-# Emit verdict as JSON (assume no recording exists)
-python casegraph_matula.py --json --recording-exists=false
-```
-
-## Example JSON output
-```json
-{
-  "case_id": "Matula_CSSPraha_2025",
-  "scores": {
-    "duty_omission_breach": 1.0,
-    "behavioural_alibi": 1.0,
-    "false_accusation": 0.75
-  },
-  "flags": {
-    "binding_judgment_ignored": true,
-    "alibi_detected": true
-  },
-  "justification": [
-    "High likelihood of breach: acknowledged duty + binding civil judgment + withdrawal via euphemism (N1, N2).",
-    "Behavioural alibi detected: acknowledgement + refusal framed as ‘conflictual relationship’.",
-    "Binding civil judgment appears ignored/downgraded.",
-    "False-accusation risk elevated: allegation of unauthorized recording contradicted by evidence."
-  ]
-}
 ```
 
 # Minimal expression set illustrating the issue:
